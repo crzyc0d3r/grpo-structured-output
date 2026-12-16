@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="511" height="959" viewBox="0 0 511 959" role="img" aria-labelledby="title description">
+  <title id="title">Training a policy to produce valid JSON with GRPO workflow from Prompt to Logs: mean reward,</title>
+  <desc id="description">Prompt (invoice record) → Sample group of G completions PositionalPolicy. Sample group of G completions PositionalPolicy → detokenize vocab.py. detokenize vocab.py → Reward function parse + schema check 0.0 / 0.5 / 1.0. Reward function parse + schema check 0.0 / 0.5 / 1.0 → Group-relative advantages (reward - group mean) / std. Group-relative advantages (reward - group mean) / std → Policy-gradient update + KL penalty to frozen reference. Policy-gradient update + KL penalty to frozen reference → Sample group of G completions PositionalPolicy (new logits). Policy-gradient update + KL penalty to frozen reference → Logs: mean reward, valid fraction, KL.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-code" class="glyph"><path d="M14 12 3 24l11 12m20-24 11 12-11 12M29 6 19 42"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+    <g id="i-shield" class="glyph"><path d="M24 3 6 10v10q0 15 18 25 18-10 18-25V10zM15 23l6 6 12-13"/></g>
+    <g id="i-wave" class="glyph"><path d="M4 21v6m7-15v24m7-32v40m7-28v16m7-23v30m7-23v16m6-11v6" stroke-width="4"/></g>
+  </defs>
+  <rect x="1" y="1" width="509" height="957" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M284.5,76.26 C284.5,86.38 284.5,97.62 284.5,108.73" class="edge-bg"/><path d="M284.5,76.26 C284.5,86.38 284.5,97.62 284.5,108.73" class="edge"/><polygon class="arrow" points="288.11,108.41 284.5,118.71 280.9,108.41"/></g>
+    <g class="gray"><path d="M255.68,222.47 C249.12,233.61 242.15,245.45 235.58,256.61" class="edge-bg"/><path d="M255.68,222.47 C249.12,233.61 242.15,245.45 235.58,256.61" class="edge"/><polygon class="arrow" points="238.71,258.4 230.37,265.45 232.49,254.75"/></g>
+    <g class="gray"><path d="M193.28,345.27 C189.61,355.61 185.53,367.13 181.5,378.48" class="edge-bg"/><path d="M193.28,345.27 C189.61,355.61 185.53,367.13 181.5,378.48" class="edge"/><polygon class="arrow" points="184.99,379.44 178.15,387.94 178.19,377.03"/></g>
+    <g class="gray"><path d="M157.47,491.26 C157.03,501.7 156.57,512.87 156.12,523.75" class="edge-bg"/><path d="M157.47,491.26 C157.03,501.7 156.57,512.87 156.12,523.75" class="edge"/><polygon class="arrow" points="159.72,523.73 155.69,533.87 152.52,523.43"/></g>
+    <g class="gray"><path d="M186.34,637.26 C193.92,648.52 202.08,660.63 209.95,672.31" class="edge-bg"/><path d="M186.34,637.26 C193.92,648.52 202.08,660.63 209.95,672.31" class="edge"/><polygon class="arrow" points="212.73,669.98 215.5,680.54 206.75,674.01"/></g>
+    <g class="gray"><path d="M304.95,683.52 C327.5,657.86 348.5,624.34 348.5,588.51 348.5,306.01 348.5,306.01 348.5,306.01 348.5,281.23 339.32,256.22 327.91,234.69" class="edge-bg"/><path d="M304.95,683.52 C327.5,657.86 348.5,624.34 348.5,588.51 348.5,306.01 348.5,306.01 348.5,306.01 348.5,281.23 339.32,256.22 327.91,234.69" class="edge"/><polygon class="arrow" points="324.86,236.62 322.92,225.88 331.13,233.07"/></g>
+    <g class="gray"><path d="M250.5,783.47 C250.5,794.01 250.5,805.18 250.5,815.81" class="edge-bg"/><path d="M250.5,783.47 C250.5,794.01 250.5,805.18 250.5,815.81" class="edge"/><polygon class="arrow" points="254.11,815.61 250.5,825.91 246.9,815.61"/></g>
+    <g class="ink"><rect class="node" x="178.5" y="0" width="212" height="76" rx="14"/><circle class="well" cx="209.5" cy="38" r="20"/><use xlink:href="#i-wave" transform="translate(196.3,24.8) scale(.55)"/><text x="305.5" y="32.5" class="main">Prompt</text><text x="305.5" y="55.5" class="sub">(invoice record)</text></g>
+    <g class="violet"><rect class="node" x="164.5" y="123" width="240" height="99" rx="14"/><circle class="well" cx="195.5" cy="172.5" r="20"/><use xlink:href="#i-shield" transform="translate(182.3,159.3) scale(.55)"/><text x="305.5" y="155.5" class="main">Sample group of G</text><text x="305.5" y="178.5" class="main">completions</text><text x="305.5" y="201.5" class="sub">PositionalPolicy</text></g>
+    <g class="blue"><rect class="node" x="120.5" y="269.01" width="172" height="76" rx="14"/><circle class="well" cx="151.5" cy="307.01" r="20"/><use xlink:href="#i-code" transform="translate(138.3,293.81) scale(.55)"/><text x="227.5" y="301.51" class="main">detokenize</text><text x="227.5" y="324.51" class="sub">vocab.py</text></g>
+    <g class="violet"><rect class="node" x="26" y="392.01" width="267" height="99" rx="14"/><circle class="well" cx="57" cy="441.51" r="20"/><use xlink:href="#i-scale" transform="translate(43.8,428.31) scale(.55)"/><text x="180.5" y="424.51" class="main">Reward function</text><text x="180.5" y="447.51" class="sub">parse + schema check</text><text x="180.5" y="470.51" class="sub">0.0 / 0.5 / 1.0</text></g>
+    <g class="violet"><rect class="node" x="0" y="538.01" width="307" height="99" rx="14"/><circle class="well" cx="31" cy="587.51" r="20"/><use xlink:href="#i-scale" transform="translate(17.8,574.31) scale(.55)"/><text x="174.5" y="570.51" class="main">Group-relative advantages</text><text x="174.5" y="593.51" class="sub">(reward - group mean) /</text><text x="174.5" y="616.51" class="sub">std</text></g>
+    <g class="violet"><rect class="node" x="113" y="684.01" width="275" height="99" rx="14"/><circle class="well" cx="144" cy="733.51" r="20"/><use xlink:href="#i-shield" transform="translate(130.8,720.31) scale(.55)"/><text x="271.5" y="716.51" class="main">Policy-gradient update</text><text x="271.5" y="739.51" class="sub">+ KL penalty to frozen</text><text x="271.5" y="762.51" class="sub">reference</text></g>
+    <g class="ink"><rect class="node" x="128" y="830.01" width="245" height="76" rx="14"/><circle class="well" cx="159" cy="868.01" r="20"/><use xlink:href="#i-scale" transform="translate(145.8,854.81) scale(.55)"/><text x="271.5" y="862.51" class="main">Logs: mean reward,</text><text x="271.5" y="885.51" class="sub">valid fraction, KL</text></g>
+    <g class="gray"><rect class="pill" x="352.5" y="426.51" width="102" height="30" rx="10"/><text x="403.5" y="447.11" class="badge">new logits</text></g>
+  </g>
+</svg>

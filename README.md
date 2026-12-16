@@ -1,6 +1,8 @@
-# grpo-structured-output
+# Training a policy to produce valid JSON with GRPO
 
-A CPU-only, numpy-sized demonstration of **GRPO (Group Relative Policy Optimization)** training a generative policy to emit **reliable, schema-valid JSON** — the same recipe used to fine-tune real LLMs for structured extraction, shrunk to something that runs in seconds with no GPU and no API key.
+Train a generative policy to emit schema-valid JSON with **Group
+Relative Policy Optimization (GRPO)**. The NumPy simulation runs
+on the CPU without API keys.
 
 ## Why
 
@@ -36,16 +38,7 @@ The "model" is a tabular positional policy over a tiny token vocabulary (a stand
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    P["Prompt<br/>(invoice record)"] --> S["Sample group of G completions<br/>PositionalPolicy"]
-    S --> D["detokenize<br/>vocab.py"]
-    D --> R["Reward function<br/>parse + schema check<br/>0.0 / 0.5 / 1.0"]
-    R --> N["Group-relative advantages<br/>(reward - group mean) / std"]
-    N --> U["Policy-gradient update<br/>+ KL penalty to frozen reference"]
-    U -->|new logits| S
-    U --> L["Logs: mean reward,<br/>valid fraction, KL"]
-```
+![Training a policy to produce valid JSON with GRPO workflow from Prompt to Logs: mean reward,](docs/architecture.svg)
 
 ## Run
 
